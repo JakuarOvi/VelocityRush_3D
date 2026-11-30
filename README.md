@@ -3,6 +3,18 @@
 **An endless, scenic 3D driving simulator** built with C++, OpenGL and FreeGLUT.
 Made for the *CSE 4022 – Computer Graphics & Image Processing Lab*.
 
+<p align="center">
+  <a href="https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/velocityRush3D.exe">
+    <img src="https://img.shields.io/badge/▶-PLAY%20NOW-brightgreen?style=for-the-badge&logo=windows" alt="Play Velocity Rush 3D">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/freeglut.dll">
+    <img src="https://img.shields.io/badge/⬇-DOWNLOAD%20FREEGLUT-blue?style=for-the-badge" alt="Download FreeGLUT">
+  </a>
+</p>
+
+> **Windows:** Download `velocityRush3D.exe` and `freeglut.dll`, keep both files in the same folder, then run the executable.
+
 The road, hills, mountains and trees are generated from the distance you have driven, so the drive never ends and nothing is stored in memory.
 
 ## Screenshots
@@ -30,12 +42,6 @@ The road, hills, mountains and trees are generated from the distance you have dr
 ### HUD and Boost
 
 ![HUD and boost](VelocityRush_3D/img/hud.jpg)
-
-## Play
-
-**[Download and play Velocity Rush 3D](https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/velocityRush3D.exe)**
-
-Windows only: download `velocityRush3D.exe`, keep `freeglut.dll` in the same folder, and run it.
 
 ## Features
 
