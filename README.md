@@ -5,25 +5,37 @@ Made for the *CSE 4022 – Computer Graphics & Image Processing Lab*.
 
 The road, hills, mountains and trees are generated from the distance you have driven, so the drive never ends and nothing is stored in memory.
 
-![Day drive](screenshots/day.jpg)
+## Screenshots
+
+### Main Menu
+
+![Main menu](VelocityRush_3D/img/menu.jpg)
+
+### Day Drive
+
+![Day drive](VelocityRush_3D/img/day.jpg)
+
+### Sunset
+
+![Sunset](VelocityRush_3D/img/sunset.jpg)
+
+### Rainy Weather
+
+![Rain](VelocityRush_3D/img/rain.jpg)
+
+### Night with Headlights
+
+![Night](VelocityRush_3D/img/night.jpg)
+
+### HUD and Boost
+
+![HUD and boost](VelocityRush_3D/img/hud.jpg)
 
 ## Play
 
 **[Download and play Velocity Rush 3D](https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/velocityRush3D.exe)**
 
 Windows only: download `velocityRush3D.exe`, keep `freeglut.dll` in the same folder, and run it.
-
-## Screenshots
-
-| Sunset | Rain |
-|---|---|
-| ![Sunset](screenshots/sunset.jpg) | ![Rain](screenshots/rain.jpg) |
-
-| Night with headlights | Dashboard and boost |
-|---|---|
-| ![Night](screenshots/night.jpg) | ![HUD](screenshots/hud.jpg) |
-
-![Menu](screenshots/menu.jpg)
 
 ## Features
 
@@ -56,6 +68,7 @@ Windows only: download `velocityRush3D.exe`, keep `freeglut.dll` in the same fol
 ## Build
 
 **Windows – Code::Blocks (MinGW)**
+
 1. Install FreeGLUT for MinGW.
 2. Create a Console Project and add **all** `.cpp` files from `src/` and the `.h` files from `include/`.
 3. Add the include path `include/`.
@@ -63,10 +76,12 @@ Windows only: download `velocityRush3D.exe`, keep `freeglut.dll` in the same fol
 5. Build and run. Keep `freeglut.dll` next to the `.exe`.
 
 **Windows – Visual Studio**
+
 1. Install FreeGLUT with vcpkg: `vcpkg install freeglut:x64-windows`.
 2. Add all `.cpp` files to an empty C++ project. Link `freeglut.lib`, `glu32.lib`, `opengl32.lib`, `winmm.lib`.
 
 **Linux / macOS** (no engine sound, audio is Windows only)
+
 ```bash
 # Ubuntu: sudo apt install freeglut3-dev libglu1-mesa-dev
 make
@@ -82,7 +97,7 @@ One file pair per feature:
 | Feature | Files |
 |---|---|
 | Entry point, GLUT setup | `main.cpp` |
-| Shared data and helpers | `game_state`, `common.h`, `mathutil.h` |
+| Shared data and helpers | `game_state.h`, `common.h`, `mathutil.h` |
 | Noise | `noise` |
 | Road curve and terrain height | `road` |
 | Physics, gearbox, autodrive, coins | `simulation` |
@@ -98,11 +113,11 @@ One file pair per feature:
 | Textures and display lists | `resources` |
 | Best-distance save | `persistence` |
 
-```
+```text
 VelocityRush_3D/
-├── src/            # .cpp files
-├── include/        # .h files
-├── screenshots/    # images used in this README
+├── src/                  # .cpp files
+├── include/              # .h files
+├── img/                  # images used in this README
 ├── Makefile
 └── README.md
 ```
