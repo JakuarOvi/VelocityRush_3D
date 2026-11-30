@@ -1,11 +1,10 @@
 # Velocity Rush 3D
 
 **An endless, scenic 3D driving simulator** built with C++, OpenGL and FreeGLUT.
-Made for the *CSE 4022 – Computer Graphics & Image Processing Lab*.
+Made for the *CSE 402 – Computer Graphics & Image Processing Lab*.
 
 <p align="center">
   <a href="https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/velocityRush3D.exe">
-    <img src="https://img.shields.io/badge/▶-PLAY%20NOW-brightgreen?style=for-the-badge&logo=windows" alt="Play Velocity Rush 3D">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/JakuarOvi/VelocityRush_3D/raw/refs/heads/main/freeglut.dll">
